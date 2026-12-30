@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import NumberBox from 'devextreme-react/number-box';
 import type { NumberBoxTypes } from 'devextreme-react/number-box';
 import notify from 'devextreme/ui/notify';
